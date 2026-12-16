@@ -1,0 +1,16 @@
+{
+  "name": "KALE Sistem Akademisi",
+  "short_name": "KALE Akademi",
+  "description": "Uygulamalı Kod Okuma, Üniversite Bilgisayar Bilimleri, Ajantik Mimari ve Sistem Mühendisliği Akademisi",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

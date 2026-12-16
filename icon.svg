@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#0F172A"/>
+  <rect x="5" y="5" width="118" height="118" rx="23" stroke="#1E293B" stroke-width="2"/>
+  <!-- KALE 3-Burçlu Sur Tacı -->
+  <path d="M30 22H46V31H56V22H72V31H82V22H98V37H30V22Z" fill="#3B82F6"/>
+  <!-- Geometrik Mimari 'K' Omurgası -->
+  <rect x="30" y="44" width="16" height="60" rx="2" fill="#F8FAFC"/>
+  <path d="M50 72L81 44H99L66 73L100 104H81L50 75V72Z" fill="#F8FAFC"/>
+</svg>

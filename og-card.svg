@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- KALE Sistem Akademisi Amblemi -->
+  <g transform="translate(88, 84) scale(0.56)">
+    <rect width="128" height="128" rx="28" fill="#0F172A"/>
+    <path d="M30 22H46V31H56V22H72V31H82V22H98V37H30V22Z" fill="#3B82F6"/>
+    <rect x="30" y="44" width="16" height="60" rx="2" fill="#F8FAFC"/>
+    <path d="M50 72L81 44H99L66 73L100 104H81L50 75V72Z" fill="#F8FAFC"/>
+  </g>
+  <rect x="176" y="100" width="286" height="40" rx="8" fill="#F1F5F9"/>
+  <text x="196" y="126" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">KALE SİSTEM AKADEMİSİ</text>
+  <text x="88" y="238" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="50" font-weight="800">Kodu Çalıştırmadan Önce Bellekte Okuyun.</text>
+  <text x="88" y="304" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="500">Üniversite Temellerinden İleri Sistem ve Ajantik Mühendisliğe 55 Uygulamalı Ders</text>
+  <text x="88" y="388" fill="#1D4ED8" font-family="JetBrains Mono, monospace" font-size="21" font-weight="600">27 Ücretsiz Ders · 200 Bilgi Kartı · 10 Sınav · Liyakat Bursu (88+ Puan)</text>
+</svg>
